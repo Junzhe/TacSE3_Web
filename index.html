@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUR PAPER TITLE</title>
+  <style>
+    /* ── Reset & base ─────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', serif;
+      font-size: 17px;
+      line-height: 1.7;
+      color: #222;
+      background: #fff;
+    }
+
+    a { color: #1a73e8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Layout container ─────────────────────────────────────────── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── Header / Hero ────────────────────────────────────────────── */
+    header {
+      background: #f8f9fa;
+      border-bottom: 1px solid #e0e0e0;
+      padding: 56px 0 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .authors {
+      font-size: 1.05rem;
+      color: #444;
+      margin-bottom: 6px;
+    }
+
+    .affiliations {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 28px;
+    }
+
+    /* ── Link buttons ─────────────────────────────────────────────── */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 20px;
+      border: 2px solid #333;
+      border-radius: 6px;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #333;
+      background: #fff;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .btn:hover {
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* ── Sections ─────────────────────────────────────────────────── */
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid #ececec;
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #ddd;
+    }
+
+    p { margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Method figure placeholder ────────────────────────────────── */
+    .figure-placeholder {
+      background: #f0f0f0;
+      border: 2px dashed #ccc;
+      border-radius: 8px;
+      padding: 60px 20px;
+      text-align: center;
+      color: #888;
+      font-style: italic;
+      margin: 24px 0;
+    }
+
+    /* ── Video grid ───────────────────────────────────────────────── */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .video-item h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    .video-item video {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+      background: #000;
+    }
+
+    /* ── BibTeX block ─────────────────────────────────────────────── */
+    .bibtex {
+      background: #f5f5f5;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 20px 24px;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.85rem;
+      line-height: 1.6;
+      overflow-x: auto;
+      white-space: pre;
+      margin-top: 16px;
+    }
+
+    /* ── Footer ───────────────────────────────────────────────────── */
+    footer {
+      background: #f8f9fa;
+      border-top: 1px solid #e0e0e0;
+      padding: 36px 0;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    footer p { margin-bottom: 6px; }
+
+    /* ── Responsive ───────────────────────────────────────────────── */
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      .video-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     HEADER  –  Title · Authors · Affiliations · Link buttons
+═══════════════════════════════════════════════════════════════════ -->
+<header>
+  <div class="container">
+    <h1>YOUR PAPER TITLE</h1>
+    <p class="authors">
+      Author 1<sup>1</sup>,&nbsp;
+      Author 2<sup>2</sup>
+    </p>
+    <p class="affiliations">
+      <sup>1</sup>Institution One &nbsp;|&nbsp;
+      <sup>2</sup>Institution Two
+    </p>
+    <div class="btn-row">
+      <a class="btn" href="#">📄 Paper</a>
+      <a class="btn" href="#">📑 arXiv</a>
+      <a class="btn" href="#">💻 Code</a>
+      <a class="btn" href="#">🎬 Video</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- ═════════════════════════════════════════════════════════════════
+       ABSTRACT
+  ═════════════════════════════════════════════════════════════════ -->
+  <section id="abstract">
+    <h2>Abstract</h2>
+    <p>
+      YOUR ABSTRACT HERE. Replace this paragraph with a concise summary of your
+      paper — the problem you solve, your key approach, and main results. Keep
+      it to roughly 150–250 words.
+    </p>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════
+       METHOD / APPROACH
+  ═════════════════════════════════════════════════════════════════ -->
+  <section id="method">
+    <h2>Method</h2>
+    <p>
+      Describe your technical approach here. Explain the key components, design
+      choices, and how they work together to solve the problem. You may include
+      an overview figure below by replacing the placeholder with an
+      <code>&lt;img&gt;</code> tag.
+    </p>
+
+    <div class="figure-placeholder">
+      [ Method overview figure — replace with &lt;img src="method.png" alt="Method overview" /&gt; ]
+    </div>
+
+    <p>
+      Continue with additional details about your method, such as network
+      architecture, training procedure, or algorithm pseudocode as appropriate.
+    </p>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════
+       RESULTS / DEMO
+  ═════════════════════════════════════════════════════════════════ -->
+  <section id="results">
+    <h2>Results &amp; Demo</h2>
+    <p>
+      Qualitative demonstrations of our approach. Videos play automatically on
+      load (muted) and loop continuously.
+    </p>
+
+    <div class="video-grid">
+      <div class="video-item">
+        <h3>Demo 1</h3>
+        <video controls autoplay muted loop>
+          <source src="demo1.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+
+      <div class="video-item">
+        <h3>Demo 2</h3>
+        <video controls autoplay muted loop>
+          <source src="demo2.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════
+       BIBTEX
+  ═════════════════════════════════════════════════════════════════ -->
+  <section id="citation">
+    <h2>Citation</h2>
+    <p>If you find this work useful, please cite:</p>
+    <div class="bibtex">@inproceedings{yourkey2025,
+  title     = {YOUR PAPER TITLE},
+  author    = {Author, One and Author, Two},
+  booktitle = {Conference Name},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/YOUR_ARXIV_ID}
+}</div>
+  </section>
+
+</main><!-- /.container -->
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     FOOTER  –  Acknowledgements
+═══════════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <p><strong>Acknowledgements</strong></p>
+    <p>
+      This work was supported by [funding agency / grant number].
+      We thank [names / labs] for helpful discussions and feedback.
+    </p>
+    <p style="margin-top:14px; color:#999; font-size:0.82rem;">
+      Website template inspired by academic project pages.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
